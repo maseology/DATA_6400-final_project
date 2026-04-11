@@ -2,11 +2,13 @@
 
 Final project submission for DATA\*6400\*01: Machine Learning for Sequences (2026-04-10)
 
-    ABSTRACT
-    
-    Predicting streamflow in ungauged basins remains a persistent challenge in hydrology. This study investigates whether large language models (LLMs) can provide improved watershed representations for regional rainfall-runoff modelling by transforming structured basin descriptors into natural-language summaries and embedding them as fixed-length vectors. The proposed framework consists of a language-modelling pipeline that generates basin descriptions and embeddings, and a sequence-based rainfall–runoff model that uses these embeddings as static context alongside daily meteorological inputs. 
-    
-    Using data from 328 gauged watersheds in southern Ontario, Canada, we evaluate the proposed approach against a calibrated conceptual model and a neural baseline conditioned on conventional numerical descriptors. Results show that embedding-based representations achieve the strongest overall performance in calibrated settings, indicating that language-derived descriptions can effectively encode hydrologically relevant information. In zero-shot experiments on held-out basins, performance degrades relative to calibrated models and numerical descriptors remain more robust. These findings suggest that language-based watershed representations are a viable alternative to traditional feature engineering and offer a promising direction for knowledge-based representation in hydrological modelling.
+```
+ABSTRACT
+
+Predicting streamflow in ungauged basins remains a persistent challenge in hydrology. This study investigates whether large language models (LLMs) can provide improved watershed representations for regional rainfall-runoff modelling by transforming structured basin descriptors into natural-language summaries and embedding them as fixed-length vectors. The proposed framework consists of a language-modelling pipeline that generates basin descriptions and embeddings, and a sequence-based rainfall–runoff model that uses these embeddings as static context alongside daily meteorological inputs. 
+
+Using data from 328 gauged watersheds in southern Ontario, Canada, we evaluate the proposed approach against a calibrated conceptual model and a neural baseline conditioned on conventional numerical descriptors. Results show that embedding-based representations achieve the strongest overall performance in calibrated settings, indicating that language-derived descriptions can effectively encode hydrologically relevant information. In zero-shot experiments on held-out basins, performance degrades relative to calibrated models and numerical descriptors remain more robust. These findings suggest that language-based watershed representations are a viable alternative to traditional feature engineering and offer a promising direction for knowledge-based representation in hydrological modelling.
+```
 
 ## Sub-directories
 
