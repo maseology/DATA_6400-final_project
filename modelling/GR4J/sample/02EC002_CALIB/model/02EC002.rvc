@@ -1,0 +1,16 @@
+# --------------------------------------------
+# initial conditions (.rvc) file
+# Automated GR4J build for station 02EC002: BLACK RIVER NEAR WASHAGO
+# Forced using ORMGP CDS.
+# written by M. Marchildon 2026-01-23 17:05:30
+# using pyRaven builder
+# Raven version: 3.8
+# --------------------------------------------
+
+# initial conditions
+:HRUStateVariableTable
+  :Attributes  SOIL[0]   SOIL[1]
+  :Units            mm        mm
+   LandHRUs    2.5e+02      15.0
+   LakeHRUs        0.0       0.0
+:EndHRUStateVariableTable

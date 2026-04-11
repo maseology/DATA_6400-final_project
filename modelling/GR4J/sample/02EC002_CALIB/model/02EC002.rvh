@@ -1,0 +1,23 @@
+# --------------------------------------------
+# Raven HRU Definition (.rvh) file
+# Automated GR4J build for station 02EC002: BLACK RIVER NEAR WASHAGO
+# Forced using ORMGP CDS.
+# written by M. Marchildon 2026-01-23 17:05:30
+# using pyRaven builder
+# Raven version: 3.8
+# --------------------------------------------
+
+####
+:SubBasins
+ :Attributes                               NAME  DOWNSTREAM_ID        PROFILE   REACH_LENGTH    GAUGED
+ :Units                                    none           none           none             km      none
+  1                                     02EC002             -1           NONE_AUTO                   1
+:EndSubBasins
+
+####
+:HRUs
+ :Attributes      AREA ELEVATION  LATITUDE LONGITUDE  BASIN_ID      LAND_USE_CLASS           VEG_CLASS        SOIL_PROFILE AQUIFER_PROFILE  TERRAIN_CLASS     SLOPE    ASPECT
+ :Units            km2         m       deg       deg      none                none                none                none            none           none       deg      degN
+  1          1497.6180       0.0   44.7137  -79.2816         1             luclass            vegclass           soilclass          [NONE]         [NONE]     0.000     0.000
+:EndHRUs
+

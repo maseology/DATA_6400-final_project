@@ -1,0 +1,17 @@
+# --------------------------------------------
+# Raven temporal data (.rvt) file
+# Automated GR4J build for station 02EC002: BLACK RIVER NEAR WASHAGO
+# Forced using ORMGP CDS.
+# written by M. Marchildon 2026-01-23 17:05:30
+# using pyRaven builder
+# Raven version: 3.8
+# --------------------------------------------
+
+:Gauge met
+ :Latitude         44.714
+ :Longitude       -79.282
+ :Elevation         0.000
+ :RedirectToFile   input\met.rvt
+:EndGauge
+
+:RedirectToFile    input\gag.rvt
